@@ -32,7 +32,8 @@ for id in data:
     else:
         value_counts[id] = 1
 
-sorted_counts = dict(sorted(value_counts.items(), key=lambda item: item[1], reverse=True))
+# sorted_counts = dict(sorted(value_counts.items(), key=lambda item: item[1], reverse=True))
+sorted_counts = dict(sorted(value_counts.items(), key=lambda item: item[1]))
 
 result = 1
 for i, (k, v) in enumerate(sorted_counts.items()):
